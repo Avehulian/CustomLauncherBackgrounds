@@ -82,3 +82,9 @@ Edit `config.json` in the mod folder, or use the web config editor in the SIC:
 ## **License**
 
 MIT — see [LICENSE.md](LICENSE.md)
+
+## Credits
+
+* Original mod: **NEWBR33D – [CustomLauncherBackgrounds](https://github.com/NEWBR33D/CustomLauncherBackgrounds)**
+* This fork originates from `NEWBR33D/CustomLauncherBackgrounds` and is ported to SPT 4.1.6.
+* Customized and maintained by **Avehulian**.
